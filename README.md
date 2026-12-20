@@ -1,5 +1,5 @@
 ﻿# User Management System
-A RESTful backend API built Java and Spring Boot for managing user profiles.This project implements a clean layered architecture(Controller,Service,Repository,and Entity) with full CRUD functionality and relational database persistence via Spring Data JPA.
+A RESTful backend API built with Java and Spring Boot for managing user profiles.This project implements a clean layered architecture(Controller,Service,Repository,and Entity) with full CRUD functionality and relational database persistence via Spring Data JPA.
 
 # Tech Stack
 Language: Java 17+
