@@ -12,6 +12,6 @@ text
 com.example.usermanagementsystem
 |- controller # REST API endpoints and HTTP request/response handling
 |- service # Logic & validation
-|- repository # Spring Data JPA database oprations
+|- repository # Spring Data JPA database operations
 |- entity # JPA entity definitions
 |_ UsermanagementsystemApplication.java
